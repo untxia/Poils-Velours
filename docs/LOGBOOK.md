@@ -81,6 +81,17 @@ Everything that was built, changed and decided on the site, in order. Each step 
 - Project pushed to GitHub, in the `untxia/Poils-Velours` repository.
 - README in French and English, and this logbook in both languages.
 
+## 5 to 8 December 2026
+
+**Getting ready to go live**
+- Sheet for the salon: everything to confirm or correct ([FICHE-SALON.md](FICHE-SALON.md), in French).
+- Security and GDPR audit: the code is sound; four points block a real launch (requests kept in the browser, public schedule, legal notice, hosting providers) ([AUDIT-SECURITE.md](AUDIT-SECURITE.md), in French).
+
+**Live mock-up on Vercel**
+- Address: https://poils-velours.vercel.app, updated on every push to GitHub.
+- Visible to everyone, with sample information. Booking requests stay in the visitor's browser and do not reach the salon.
+- The salon's final site will be hosted in its own name.
+
 ## Before going live
 
 - The salon's real details: name, address, SIRET, hours, prices, breaks and surcharges.

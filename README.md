@@ -4,7 +4,7 @@
 
 Site vitrine d'un salon de toilettage pour chiens et chats, avec une demande de rendez-vous en ligne conforme au RGPD et Lou, une assistante intégrée qui fonctionne sans IA externe.
 
-**👉 [Voir le site (aperçu)](https://claude.ai/artifact/BXF1R2h2nKNXUuzC7Fkzz4)**
+**👉 [Voir le site (maquette en ligne)](https://poils-velours.vercel.app)**
 
 > Le nom « Poil & Velours », l'adresse, les tarifs et les liens des réseaux sociaux sont des **exemples** à remplacer par les vraies infos du salon.
 

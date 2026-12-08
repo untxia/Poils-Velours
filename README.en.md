@@ -4,7 +4,7 @@
 
 Showcase website for a dog and cat grooming salon, with a GDPR compliant online booking request and Lou, a built-in assistant that works without any external AI.
 
-**👉 [View the site (preview)](https://claude.ai/artifact/BXF1R2h2nKNXUuzC7Fkzz4)**
+**👉 [View the site (live mock-up)](https://poils-velours.vercel.app)**
 
 > The name "Poil & Velours", the address, the prices and the social media links are **placeholders** to be replaced with the salon's real details.
 

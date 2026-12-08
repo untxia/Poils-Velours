@@ -24,7 +24,7 @@ Plus tard, avec l'accord du client : backend, base-donnees, deploiement, puis fr
 Lire les rendus d'entzule et de securite, puis lancer relecteur, seo-auditor, eleanitz et berde.
 
 ## Non vérifié / à décider
-- 08/12 : aucun projet Vercel relié au dépôt (compte Vercel branché vide, aucun déploiement côté GitHub). Le lien d'aperçu du README (artifact Claude) demande une connexion : un hébergement public est à décider avec l'utilisateur.
+- 08/12 : maquette en ligne sur https://poils-velours.vercel.app (projet créé par l'utilisateur dans l'équipe Vercel « driftjoy's projects », offre Hobby, relié à GitHub). Le connecteur Vercel de Claude n'a pas les droits (403) : vérifications faites par GitHub et curl.
 - Fiche salon à remettre au client (envoi par l'utilisateur).
 - Incohérences d'exemple : résumé « Mar–Sam · 9h–19h » alors que le samedi ferme à 17h ; Démêlage « 30 min » sur la carte mais « par tranche de 15 min » dans la grille.
 - Bilatu et Zaindari (dépôts privés) pourraient remplacer seo-auditor et securite : à cloner si l'utilisateur le souhaite.

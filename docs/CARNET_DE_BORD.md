@@ -81,6 +81,17 @@ Tout ce qui a été construit, modifié et décidé sur le site, dans l'ordre. C
 - Projet envoyé sur GitHub, dans le dépôt `untxia/Poils-Velours`.
 - README en français et en anglais, et ce carnet de bord dans les deux langues.
 
+## 5 au 8 décembre 2026
+
+**Préparation de la mise en ligne**
+- Fiche à remettre au salon : tout ce qu'il faut confirmer ou corriger ([FICHE-SALON.md](FICHE-SALON.md)).
+- Audit sécurité et RGPD : le code est sain ; quatre points bloquent une vraie mise en ligne (demandes gardées dans le navigateur, planning public, mentions légales, hébergeurs) ([AUDIT-SECURITE.md](AUDIT-SECURITE.md)).
+
+**Maquette en ligne sur Vercel**
+- Adresse : https://poils-velours.vercel.app, mise à jour à chaque envoi sur GitHub.
+- Visible par tous, avec les infos d'exemple. Les demandes de rendez-vous restent dans le navigateur du visiteur et n'arrivent pas au salon.
+- Le site définitif du salon sera hébergé à son nom.
+
 ## Reste à faire avant la mise en ligne
 
 - Vraies infos du salon : nom, adresse, SIRET, horaires, tarifs, pauses et suppléments.
