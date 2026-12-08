@@ -26,6 +26,9 @@ dist-ssr
 # Aperçu en un seul fichier
 dist-apercu
 
+# Réglages locaux de Claude Code
+.claude/settings.local.json
+
 # Secrets
 .env
 .env.*
